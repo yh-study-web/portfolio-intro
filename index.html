@@ -18,6 +18,33 @@
   @media (prefers-reduced-motion: reduce) {
     .scroll { animation: none; }
   }
+  .work__img { position: relative; }
+  .work__prototypes {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: rgba(15, 23, 42, .68);
+    opacity: 0;
+    transition: opacity .2s ease;
+  }
+  .work__img:hover .work__prototypes,
+  .work__img:focus-within .work__prototypes { opacity: 1; }
+  .work__prototype-link {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+  }
+  .work__prototype-link svg { width: 36px; height: 36px; }
+  .work__prototype-link:hover { color: #b7f3df; }
+  @media (hover: none) {
+    .work__prototypes { opacity: 1; background: rgba(15, 23, 42, .45); }
+  }
 </style>
 </head>
 <body>
@@ -118,9 +145,19 @@
       </div>
       <ul class="works">
         <li class="work" data-cat="web"><article><div class="work__img"><a href="https://yh-study-web.github.io/smartfarm/" target="_blank"><img src="portfolio/work1.png" alt="스마트팜 웹사이트 리뉴얼"></a></div><div class="work__body"><span class="chip">Web</span><h3>스마트팜 웹사이트 리뉴얼</h3><p>반응형 기업 웹사이트 UX 개선 및 디자인</p></div></article></li>
-        <li class="work" data-cat="web"><article><div class="work__img"><a href="https://yh-study-web.github.io/smartfarm/housetype" target="_blank"><img src="portfolio/work2.png" alt="스마트팜 웹사이트 서브페이지 리뉴얼"></a></div><div class="work__body"><span class="chip">Web</span><h3>스마트팜 웹사이트 서브페이지 리뉴얼</h3><p>반응형 기업 웹사이트 UX 개선 및 디자인</p></div></article></li>
-        <li class="work" data-cat="web"><article><div class="work__img"><img src="portfolio/work3.png" alt="커피마마 웹사이트 리뉴얼"></div><div class="work__body"><span class="chip">Web</span><h3>커피마마 웹사이트 리뉴얼</h3><p>반응형 기업 웹사이트 UX 개선 및 디자인</p></div></article></li>
-        <li class="work" data-cat="promotion"><article><div class="work__img"><img src="portfolio/work4.png" alt="3단 리플렛 디자인"></div><div class="work__body"><span class="chip">Promotion</span><h3>3단 리플렛 디자인</h3><p>프로모션 3단 리플렛 디자인</p></div></article></li>
+        <li class="work" data-cat="web"><article><div class="work__img"><a href="https://yh-study-web.github.io/book_rental/" target="_blank"><img src="portfolio/work2.png" alt="우리집은도서관 웹사이트 리뉴얼"></a></div><div class="work__body"><span class="chip">Web</span><h3>우리집은도서관 웹사이트 리뉴얼</h3><p>반응형 기업 웹사이트 UX 개선 및 디자인</p></div></article></li>
+        <li class="work" data-cat="web"><article><div class="work__img"><img src="portfolio/work3.png" alt="커피마마 웹사이트 리뉴얼"><div class="work__prototypes">
+          <!-- 각 href를 해당 프로토타입 URL로 변경하세요. -->
+          <a class="work__prototype-link" href="https://www.figma.com/proto/Qy19jy7FKraBUckoeq3rhe/%EC%BB%A4%ED%94%BC%EB%A7%88%EB%A7%88-%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=68-107&t=EQVg1HXY4Idujqtt-0&scaling=scale-down-width&content-scaling=fixed&page-id=2%3A7" aria-label="커피마마 데스크탑 프로토타입" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"></rect><path d="M8 21h8M12 17v4M7 8h10"></path></svg>
+            <span>Desktop</span>
+          </a>
+          <a class="work__prototype-link" href="https://www.figma.com/proto/Qy19jy7FKraBUckoeq3rhe/%EC%BB%A4%ED%94%BC%EB%A7%88%EB%A7%88-%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=160-111&t=EQVg1HXY4Idujqtt-0&scaling=scale-down&content-scaling=fixed&page-id=2%3A9" aria-label="커피마마 모바일 프로토타입" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M10 5h4M11 18.5h2"></path></svg>
+            <span>Mobile</span>
+          </a>
+        </div></div><div class="work__body"><span class="chip">Web</span><h3>커피마마 웹사이트 디자인</h3><p>반응형 기업 웹사이트 UX 개선 및 디자인</p></div></article></li>
+        <li class="work" data-cat="promotion"><article><div class="work__img"><a href="portfolio/3deth_replet.jpg" target="_blank" rel="noopener noreferrer"><img src="portfolio/work4.png" alt="3단 리플렛 디자인"></a></div><div class="work__body"><span class="chip">Promotion</span><h3>3단 리플렛 디자인</h3><p>프로모션 3단 리플렛 디자인</p></div></article></li>
       </ul>
     </div>
   </section>
